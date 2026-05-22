@@ -1,0 +1,32 @@
+{
+  "name": "traceflow-cron",
+  "version": "1.0.0",
+  "description": "Lightweight TypeScript cron scheduler",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "type": "commonjs",
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "start": "npm run dev",
+    "dev": "tsup src/index.ts --format cjs --watch --dts",
+    "build": "tsup src/index.ts --format cjs --dts"
+  },
+  "keywords": [
+    "cron",
+    "scheduler",
+    "typescript",
+    "jobs"
+  ],
+  "author": "Lokith",
+  "license": "MIT",
+  "devDependencies": {
+    "@types/node": "^25.9.1",
+    "tsup": "^8.5.1",
+    "typescript": "^6.0.3"
+  },
+  "dependencies": {
+    "node-cron": "^4.2.1"
+  }
+}
